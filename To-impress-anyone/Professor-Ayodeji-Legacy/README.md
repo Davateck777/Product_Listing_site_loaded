@@ -1,19 +1,27 @@
-# Professor Emmanuel Abiodun Ayodeji — Legacy Webpage
+# Happy Birthday, Professor Ayodeji — A Life of Gold
 
-A responsive, single-page editorial biography covering Professor Ayodeji’s background, education, career path, achievements, honours, research, leadership impact, and photo gallery.
+A separate, aesthetic birthday webpage celebrating Professor Emmanuel Abiodun Ayodeji’s career, achievements, impact, kindness and the personal messages shared for his birthday.
 
 ## Open the webpage
 
-Open **`index.html`** in any modern browser. No installation, build step, server, or internet connection is required for the page itself.
+Open **`index.html`** in any modern browser. No installation, build step, server or internet connection is required for the page itself.
 
-- All three supplied photographs and the custom EAA favicon are embedded in the HTML.
-- CSS and JavaScript are inline; there are no external libraries or fonts.
-- External links are used only for the official profiles and sources listed on the page.
-- Includes mobile navigation, keyboard-accessible photo viewer, active section navigation, and Print / Save PDF support.
-- Layout tested at 320, 390, 768, and 1440 pixel widths.
+### Included
+- Elegant midnight-green, champagne-gold and ivory design
+- All three supplied photographs and the custom EAA favicon embedded in the HTML
+- Two personal birthday messages presented as letter-style tributes
+- Career statistics, scholarly impact, mentorship and institutional achievements
+- Responsive photograph gallery with keyboard-accessible viewer
+- Four interactive birthday wishes
+- Interactive candle lighting, confetti and celebration messages
+- Official career sources in the footer
 
-## Editorial approach
+### Accessibility and compatibility
+- Responsive layouts tested at phone, tablet and desktop widths
+- Reduced-motion preferences respected
+- Core content remains visible without scroll animations
+- No external fonts, libraries, scripts or stylesheets
 
-The content is based on the institutional sources linked in the page’s **Sources & editorial note** panel. Unsupported birth details and career dates were not added. Institutional figures are presented as reported by those sources and may change when the profiles are updated.
+The original career-history webpage is preserved separately in `/home/user/ayodeji-legacy/`.
 
 Compiled in December 2026.
