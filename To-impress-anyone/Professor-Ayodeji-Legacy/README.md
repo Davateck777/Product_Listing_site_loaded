@@ -18,6 +18,7 @@ Open **`index.html`** in any modern browser. No installation, build step, server
 
 ### Accessibility and compatibility
 - Responsive layouts tested at phone, tablet and desktop widths
+- On screens up to 820 px, both portrait badges sit below the photograph rather than covering it
 - Reduced-motion preferences respected
 - Core content remains visible without scroll animations
 - No external fonts, libraries, scripts or stylesheets
@@ -25,3 +26,6 @@ Open **`index.html`** in any modern browser. No installation, build step, server
 The original career-history webpage is preserved separately in `/home/user/ayodeji-legacy/`.
 
 Compiled in December 2026.
+
+**Author:** Dave Adex  
+**Company:** Dava Teck
