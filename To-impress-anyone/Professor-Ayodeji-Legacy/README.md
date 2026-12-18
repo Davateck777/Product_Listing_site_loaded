@@ -6,7 +6,7 @@ A responsive, single-page editorial biography covering Professor Ayodeji’s bac
 
 Open **`index.html`** in any modern browser. No installation, build step, server, or internet connection is required for the page itself.
 
-- All three supplied photographs are embedded in the HTML.
+- All three supplied photographs and the custom EAA favicon are embedded in the HTML.
 - CSS and JavaScript are inline; there are no external libraries or fonts.
 - External links are used only for the official profiles and sources listed on the page.
 - Includes mobile navigation, keyboard-accessible photo viewer, active section navigation, and Print / Save PDF support.
